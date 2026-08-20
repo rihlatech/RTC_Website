@@ -1,0 +1,190 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  /* ================================
+     RTC — ROYAL BLUE PALETTE
+     ================================ */
+
+  --rtc-deep-blue: #071a35;
+  --rtc-deeper-blue: #041226;
+
+  --rtc-royal-blue: #0b2a52;
+  --rtc-mid-blue: #123d70;
+
+  --rtc-light-blue: #1b568f;
+  --rtc-soft-blue: #dce9f5;
+
+  /* ================================
+     RTC — ACCENTS
+     ================================ */
+
+  --rtc-gold: #c9a758;
+  --rtc-gold-light: #dfc477;
+  --rtc-orange: #d88942;
+
+  /* ================================
+     RTC — TEXT
+     ================================ */
+
+  --rtc-white: #f2f4f7;
+  --rtc-text: #c4cdda;
+  --rtc-muted: #8fa2bd;
+
+  /* ================================
+     RTC — BORDERS
+     ================================ */
+
+  --rtc-border: rgba(196, 205, 218, 0.16);
+  --rtc-border-strong: rgba(196, 205, 218, 0.28);
+  --rtc-gold-border: rgba(201, 167, 88, 0.7);
+}
+
+/* ================================
+   RESET
+   ================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+
+  background: var(--rtc-deep-blue);
+  color: var(--rtc-white);
+
+  font-family: "Manrope", sans-serif;
+  font-weight: 300;
+
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ================================
+   HEADINGS
+   ================================ */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+
+  letter-spacing: -0.02em;
+}
+
+/* ================================
+   PARAGRAPHS
+   ================================ */
+
+p {
+  margin: 0;
+  line-height: 1.8;
+}
+
+/* ================================
+   LINKS
+   ================================ */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ================================
+   BUTTONS / INPUTS
+   ================================ */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ================================
+   IMAGES
+   ================================ */
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ================================
+   SELECTION
+   ================================ */
+
+::selection {
+  background: var(--rtc-gold);
+  color: var(--rtc-deeper-blue);
+}
+
+/* ================================
+   SCROLLBAR
+   ================================ */
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--rtc-deeper-blue);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rtc-mid-blue);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--rtc-gold);
+}
+
+/* ================================
+   FOCUS
+   ================================ */
+
+:focus-visible {
+  outline: 1px solid var(--rtc-gold);
+  outline-offset: 4px;
+}
+
+/* ================================
+   RTC GLOBAL UTILITIES
+   ================================ */
+
+.rtc-border {
+  border: 1px solid var(--rtc-border);
+}
+
+.rtc-border-gold {
+  border: 1px solid var(--rtc-gold-border);
+}
+
+.rtc-gold {
+  color: var(--rtc-gold);
+}
+
+.rtc-muted {
+  color: var(--rtc-muted);
+}
+
+.rtc-text {
+  color: var(--rtc-text);
+}
